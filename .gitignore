@@ -1,2 +1,14 @@
 .venv
 .idea
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.cache/
+allure-results/
+allure-report/
+test-results/
+*.tmp
+*.temp
