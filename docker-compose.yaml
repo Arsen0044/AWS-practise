@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  web-app:
+    image: appimage:1.0.2
+    ports:
+      - "5000:5000"
+
+  playwright-tests:
+    image: tests:1.0.5
+    environment:
+      - BASE_URL=http://web-app:5000
+    depends_on:
+      - web-app
+    command: pytest
