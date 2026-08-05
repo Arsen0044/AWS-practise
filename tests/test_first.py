@@ -53,8 +53,3 @@ def test_get_started_link(page: Page):
 #
 #     expect(page.get_by_text("Arsen's Python Automation Guide")).to_be_visible()
 #     expect(page.get_by_text("QA Press")).to_be_visible()
-
-
-
-
-
